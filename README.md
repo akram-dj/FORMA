@@ -36,7 +36,7 @@ FORMA is in active development and private testing. Source code will be publishe
 
 The first goal is **$25 for a Google Play developer account**, so FORMA can be published properly and updated for everyone.
 
-Every contribution, star and test report helps. Support links will be added here.
+Every contribution, star and test report helps. Support FORMA on Liberapay: https://liberapay.com/akram_jell/
 
 ## Roadmap
 
@@ -55,3 +55,20 @@ Coming with the public beta.
 ## Licence
 
 To be announced with the source publication.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
